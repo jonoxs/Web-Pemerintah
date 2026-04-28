@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layanan Publik - Pemerintah Kabupaten Sudiang</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: #f4f7f6; color: #333; }
+        header { background-color: #004a99; color: white; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+        header h1 { margin: 0; font-size: 1.5rem; }
+        nav a { color: white; text-decoration: none; margin-left: 15px; font-weight: bold; }
+        .container { max-width: 900px; margin: 30px auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        
+        /* Gaya Tabel */
+        table { width: 100%; border-collapse: collapse; margin-bottom: 30px; }
+        table, th, td { border: 1px solid #ddd; }
+        th, td { padding: 12px; text-align: left; }
+        th { background-color: #004a99; color: white; }
+        tr:nth-child(even) { background-color: #f2f2f2; }
+        
+        /* Gaya Formulir */
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; margin-bottom: 5px; font-weight: bold; }
+        .form-group input, .form-group textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        .btn-submit { background-color: #28a745; color: white; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; font-size: 1rem; }
+        .btn-submit:hover { background-color: #218838; }
+        
+        footer { text-align: center; padding: 15px; background-color: #222; color: white; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Kabupaten Sudiang</h1>
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="layanan.html">Data & Layanan</a>
+            <a href="login.html">Login Admin</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Transparansi Data Anggaran Daerah</h2>
+        <p>Berikut adalah ringkasan alokasi dana pembangunan daerah tahun berjalan.</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Bidang Pembangunan</th>
+                    <th>Alokasi Dana (Miliar Rupiah)</th>
+                    <th>Status Pelaksanaan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Infrastruktur Jalan</td>
+                    <td>150</td>
+                    <td>Sedang Berjalan</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Pendidikan dan Sekolah</td>
+                    <td>120</td>
+                    <td>Selesai 80%</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Kesehatan dan RSUD</td>
+                    <td>90</td>
+                    <td>Tahap Perencanaan</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <hr style="margin: 40px 0; border: 0; border-top: 1px solid #ddd;">
+
+        <h2>Formulir Pengaduan Masyarakat</h2>
+        <p>Punya keluhan terkait layanan publik? Sampaikan kepada kami melalui formulir di bawah ini.</p>
+        
+        <form action="#" method="POST">
+            <div class="form-group">
+                <label for="nama">Nama Lengkap</label>
+                <input type="text" id="nama" name="nama" required placeholder="Contoh: Budi Santoso">
+            </div>
+            <div class="form-group">
+                <label for="email">Alamat Email</label>
+                <input type="email" id="email" name="email" required placeholder="budi@email.com">
+            </div>
+            <div class="form-group">
+                <label for="pesan">Detail Pengaduan</label>
+                <textarea id="pesan" name="pesan" rows="5" required placeholder="Tuliskan keluhan atau saran Anda di sini..."></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Kirim Pengaduan</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Pemerintah Kabupaten Sudiang.</p>
+    </footer>
+
+</body>
+</html>
